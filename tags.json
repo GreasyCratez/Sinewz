@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "sinewz",
+  "kind": "effect",
+  "style": "modulation",
+  "family": "Mod",
+  "tags": ["tremolo", "filter", "analog", "pedal-style", "circuit-bent", "saturation", "rhythmic", "experimental"],
+  "clap": ["audio-effect", "tremolo", "filter", "stereo"],
+  "vst3": "Fx|Modulation|Filter"
+}

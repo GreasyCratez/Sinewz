@@ -1,0 +1,46 @@
+{
+  "name": "Sinewz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.2.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Snwz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "SINEWZ",
+  "knobs": [
+    {
+      "parameter": 2,
+      "label": "Freq"
+    },
+    {
+      "parameter": 3,
+      "label": "Depth"
+    },
+    {
+      "parameter": 7,
+      "label": "Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 1,
+      "label": "Bias"
+    },
+    {
+      "parameter": 5,
+      "label": "Mode"
+    },
+    {
+      "parameter": 8,
+      "label": "Reso"
+    }
+  ],
+  "file32": "VST/sinewz-arm32.so",
+  "file64": "VST/sinewz-arm64.so",
+  "description": "One LFO into a dirty scanning band-pass or a chop. Rate from a slow throb up into audio-rate ring, bias sets the centre or the grit, the four wave shapes (ramp up, ramp down, triangle, square), plus range, stereo and a BENT page.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
