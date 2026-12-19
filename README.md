@@ -1,5 +1,7 @@
 # Sinewz
 
+![Sinewz](docs/screenshots/sinewz.png)
+
 A scanning band-pass and a chop for Akai MPC standalones, by GreasyCratez. One LFO. In VCF it sweeps a
 dirty band-pass (the vowel, the wah, the second tone when the rate climbs). In VCA it throbs, gates, and at audio
 rates throws sidebands. Modelled on the 1975 guitar-effects processor and the later silver-plate stompbox: Level,
