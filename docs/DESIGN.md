@@ -8,6 +8,28 @@ and two stomps. Name, wordmark and mark are ours.
 Tone3000, 2026-12-13: nothing useful to capture. The effect is an LFO, so a NAM or an IR would freeze one moment of
 a sweep. Not downloaded.
 
+## 3D face, 2026-12-18 (0.3.0)
+
+Skin only. The same face made 3D (handbook `pedal-3d-process.md` and `desk-and-margins.md`): no parameter, order, uid,
+Knob FX or Q-Link change.
+
+| Part | How it is made |
+|---|---|
+| Plates | `tools/render_pedal.py` (Blender 5, path traced), checked in under `tools/chassis/`, so the build needs no Blender |
+| Positions | `tools/face_geom.py`, in the 0.2.0 face's own units (408 x 604), so everything stayed where it was |
+| Print | `tools/face_paint.py`: brushed silver plate, black border now opened for OUT and IN as on the photo, names, four wave badges, SINEWZ, lettered Greasy; the white .wtf crate on the paint |
+| Box | Black hammertone (cell bump and grey flecks), rounded corners, the plate standing proud; two signal jacks and a power socket in the side walls |
+| Knobs | Red: knurled skirt, shoulder, rimmed top. Blue: knurled skirt, cupped hub, short beak with its white line, long flat tail (closer to the photo than 0.2.0) |
+| Live on the pedal | Red pointers as film strips in the plate's perspective; the chickenhead and both footswitches as rendered patches; the lamp as a 2D lens in its 3D bezel |
+| Desk | `tools/desk_wood.py` (byte copy of the house `desk_wood.py`), mapped at three quarters size under this pedal |
+| Deck | A black hammertone sheet with the brushed plate as its name strip; the pedal's knob moulded in charcoal with a red pointer; rendered push keys in lamp rings. Live values are height 26 |
+
+Bake order: `face_paint.py`, `desk_wood.py --out tools/chassis`, then `blender -b -P tools/render_pedal.py` with
+`-- --desk`, `-- --parts`, and with no argument (`--cpu` when the GPU is busy).
+
+Still different from the photo: the lamp does not blink with the LFO; the stomps are round (no hex nut), as since 0.1.1;
+the jacks are our own placing. Built and tested offline; not installed, not seen on the MPC screen.
+
 ## What the photo shows, and what we drew
 
 | | The pedal | Ours |

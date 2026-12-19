@@ -5,9 +5,8 @@ dirty band-pass (the vowel, the wah, the second tone when the rate climbs). In V
 rates throws sidebands. Modelled on the 1975 guitar-effects processor and the later silver-plate stompbox: Level,
 Bias, Freq, Depth, a four-way wave knob (ramp up, ramp down, triangle, square), and two stomps.
 
-Status: 0.2.0 (2026-12-14): the wave knob now has the pedal's four waves (ramp up, ramp down, triangle, square)
-instead of our three (arch, peak, square), with four badges on the face as in the photo. Built and tested offline,
-installed on the Key 61 2026-12-14 (app not restarted), not heard.
+Status: 0.3.0 (2026-12-18): skin only, the pedal as a 3D object on a butcher-block desk with the deck beside it.
+Built and tested offline; tested on the MPC Key 61 (MPC OS 3.11.0.12), 2026-12-19.
 
 Needs MPC OS 3.10.1 or later, with External plugins enabled (Preferences → Enhancements (Beta) → Enable Enhancements
 and External Plugin Support). It also runs on the MPC Sample as Knob FX (firmware v1.4.0 or later; MIDI Config →
@@ -16,8 +15,8 @@ on a drive. It does not run as an instrument.
 
 ## Pages
 
-- **PEDAL**: the box on the left (touch the red knobs, the blue wave knob, the two stomps). The red lamp is lit while
-  the effect is on. On the right, the deck, marked OURS, four Q-Link columns.
+- **PEDAL**: the box on the left (touch the red knobs, the blue wave knob, the two stomps), rendered in 3D on a
+  wooden desk. The red lamp is lit while the effect is on. On the right, the deck, marked OURS, four Q-Link columns.
   Mode, Sync and Bypass on the deck are round keys with a lamp ring and their state in the value window.
 - **BENT**: the same circuit after a bender got to it. Down = the stock pedal, bit for bit.
 
@@ -74,6 +73,9 @@ The lamp shows bypass, not the LFO. No MIDI CC chart of our own: the knobs are 0
 ## Build
 
 `python tools/build_all.py` from this folder. The install folder is `build/GreasyCratez - VST - Sinewz`.
+The 3D plates are checked in under `tools/chassis/`, so the build needs no Blender. To bake them again (Blender 5.x):
+`python tools/face_paint.py`, `python tools/desk_wood.py --out tools/chassis`, then `blender -b -P
+tools/render_pedal.py` three times: `-- --desk`, `-- --parts`, and with no argument for the pedal.
 
 ## Contact
 
@@ -91,6 +93,7 @@ Montserrat and Sedgwick Ave (OFL, licences in `tools/fonts/`) are used for the s
 
 ## Changes
 
+* **0.3.0** (2026-12-18): Skin only: a 3D pedal skin. A rendered black hammertone box with a brushed silver plate, real 3D knobs, chickenhead and footswitches, on a butcher-block desk with the deck beside it. No parameter, Q-Link or sound change.
 * **0.2.0** (2026-12-14): Wave has the pedal's four positions: Ramp Up, Ramp Down, Triangle, Square (was Arch, Peak, Square). Init is Triangle (was Peak, the same shape). Programs that used Arch now use Triangle with Smooth up; Saw Pull uses Ramp Up; Bent: Leak uses Ramp Down. A project saved with 0.1.x may open on a different wave.
 * **0.1.1** (2026-12-13): Skin only: the face re-laid from the photo, the deck switches drawn as keys. No parameter or sound change.
 * **0.1.0** (2026-12-13): First build.
